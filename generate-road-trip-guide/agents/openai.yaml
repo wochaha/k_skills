@@ -1,0 +1,4 @@
+interface:
+  display_name: "多交通方式旅行攻略"
+  short_description: "Browser核验交通衔接并统一归档可执行旅行攻略"
+  default_prompt: "使用 $generate-road-trip-guide，在统一攻略目录中通过 Browser 核验每段交通，比较全队价格、门到门时间与衔接风险，并生成可验证的完整攻略。"
